@@ -38,8 +38,12 @@ function Footer() {
           ))}
         </div>
         {/* Copyright */}
-        <p className={styles.copyright}>
+        {/* <p className={styles.copyright}>
           © 1997-2026 Netflix, 2026 Zelalem Belay. All rights reserved.
+        </p> */}
+        <p className={styles.copyright}>
+          Unofficial Streaming UI Demo | Built by Zelalem Belay. Not affiliated
+          with Netflix.
         </p>
       </div>
     </footer>
